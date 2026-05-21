@@ -1,0 +1,7 @@
+[
+  { "vendedor": "Ana", "producto": "Camisa", "cantidad": 2, "precio": 25 },
+  { "vendedor": "Luis", "producto": "Pantalón", "cantidad": 1, "precio": 40 },
+  { "vendedor": "Ana", "producto": "Zapatos", "cantidad": 1, "precio": 60 },
+  { "vendedor": "Luis", "producto": "Camisa", "cantidad": 3, "precio": 25 },
+  { "vendedor": "Marta", "producto": "Zapatos", "cantidad": 2, "precio": 60 }
+]
